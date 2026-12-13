@@ -19,7 +19,7 @@ npm run preview   # serves dist/ locally
 
 ## Deploy
 
-Vercel is connected to the GitHub repo. **Every push to `main` deploys to production.** Branches and PRs get preview URLs. Vercel detects Vite on its own, so the project needs no build configuration.
+Vercel is connected to the GitHub repo. Work happens on **`develop`**: each push there gets a preview URL. **Merging into `main` deploys to production.** Vercel detects Vite on its own, so the project needs no build configuration.
 
 Useful CLI commands (the folder is already linked through `.vercel/`):
 

@@ -15,7 +15,7 @@ A personal portfolio for André's friend Vinicius (Valves Films), a video editor
 
 - Repo: `github.com/ViniciusAlvesz/ValvesFilms`. We push with the **drunksheep** account (gh CLI already authenticated).
 - This repo has its own identity in `.git/config`: `André Facchini <13896042+drunksheep@users.noreply.github.com>`. The global config uses the work email (andrmedeiros account). Don't use that here, or GitHub credits the wrong account. In a new clone, set it up again.
-- **Push to `main` = production deploy** on valvesfilms.com.br. Commit/push only when asked. To roll back: `vercel rollback`.
+- **Branches:** day-to-day work happens on `develop` (each push there gets a Vercel *preview* URL, not production). **Push or merge to `main` = production deploy** on valvesfilms.com.br. Commit/push only when asked. To roll back: `vercel rollback`.
 - The Vercel CLI is installed and logged in; the folder is linked (`.vercel/`, `.env.local` are in `.gitignore`).
 
 ## Open items (as of 2026-12-12)
