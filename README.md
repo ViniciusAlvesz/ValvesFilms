@@ -69,3 +69,12 @@ All of it is in `public/content/site.json`:
 3. Enable CORS on WP for the site's domain.
 
 No changes are needed in the render or animation code.
+
+## References
+
+Visual and interaction references for the project:
+
+- https://andremograph-portfolio.vercel.app/ (structure: featured work, filters by category, color before/after)
+- https://gamerando.framer.website/
+- https://artedez.com.br/
+- https://calculadora-vertigo.netlify.app/
