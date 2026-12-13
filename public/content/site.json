@@ -1,0 +1,89 @@
+{
+  "site": {
+    "name": "Vitutai",
+    "role": "Editor de vídeo & Motion Designer",
+    "location": "Rio de Janeiro, BR",
+    "timezone": "America/Sao_Paulo",
+    "available": true,
+    "availableLabel": "Disponível para projetos",
+    "email": "contato@vitutai.com",
+    "whatsapp": "5521999999999",
+    "socials": [
+      { "label": "Instagram", "url": "https://instagram.com/" },
+      { "label": "Vimeo", "url": "https://vimeo.com/" },
+      { "label": "YouTube", "url": "https://youtube.com/" },
+      { "label": "LinkedIn", "url": "https://linkedin.com/" }
+    ]
+  },
+
+  "hero": {
+    "title": "Vitutai",
+    "kicker": "Showreel 2026",
+    "lines": ["Edição", "Motion", "Color"],
+    "subtitle": "Cortes com ritmo, histórias com intenção. Edito filmes, campanhas e conteúdo que prendem do primeiro ao último frame.",
+    "reel": {
+      "poster": "media/reel.jpg",
+      "loop": "media/reel.mp4",
+      "player": { "type": "mp4", "src": "media/reel.mp4" }
+    }
+  },
+
+  "marquee": ["Edição", "Motion Design", "Color Grading", "Sound Design", "Social Cuts", "Documentário", "Publicidade", "Videoclipe"],
+
+  "categories": [
+    { "id": "edicao", "label": "Edição" },
+    { "id": "motion", "label": "Motion" },
+    { "id": "color", "label": "Color" },
+    { "id": "social", "label": "Social" }
+  ],
+
+  "featured": {
+    "title": "Trabalhos em destaque",
+    "projects": ["p01", "p05", "p02", "p07"]
+  },
+
+  "projects": [
+    { "id": "p01", "title": "Ignição", "client": "Marca Automotiva", "year": 2026, "category": "edicao", "duration": "01:12", "thumb": "media/p01.jpg", "preview": "media/p01.mp4", "player": { "type": "mp4", "src": "media/p01.mp4" } },
+    { "id": "p02", "title": "Ciclo Vivo", "client": "Festival de Música", "year": 2026, "category": "motion", "duration": "00:45", "thumb": "media/p02.jpg", "preview": "media/p02.mp4", "player": { "type": "mp4", "src": "media/p02.mp4" } },
+    { "id": "p03", "title": "Neon Tropical", "client": "Artista Independente", "year": 2025, "category": "color", "duration": "03:28", "thumb": "media/p03.jpg", "preview": "media/p03.mp4", "player": { "type": "mp4", "src": "media/p03.mp4" } },
+    { "id": "p04", "title": "Regra 110", "client": "Estúdio de Games", "year": 2025, "category": "motion", "duration": "00:30", "thumb": "media/p04.jpg", "preview": "media/p04.mp4", "player": { "type": "mp4", "src": "media/p04.mp4" } },
+    { "id": "p05", "title": "Profundidade", "client": "Documentário", "year": 2025, "category": "edicao", "duration": "12:04", "thumb": "media/p05.jpg", "preview": "media/p05.mp4", "player": { "type": "mp4", "src": "media/p05.mp4" } },
+    { "id": "p06", "title": "Areia & Luz", "client": "Moda Praia", "year": 2025, "category": "color", "duration": "00:58", "thumb": "media/p06.jpg", "preview": "media/p06.mp4", "player": { "type": "mp4", "src": "media/p06.mp4" } },
+    { "id": "p07", "title": "Fractal", "client": "Agência Criativa", "year": 2024, "category": "social", "duration": "00:15", "thumb": "media/p07.jpg", "preview": "media/p07.mp4", "player": { "type": "mp4", "src": "media/p07.mp4" } },
+    { "id": "p08", "title": "Maré Baixa", "client": "Marca de Bebidas", "year": 2024, "category": "social", "duration": "00:20", "thumb": "media/p08.jpg", "preview": "media/p08.mp4", "player": { "type": "mp4", "src": "media/p08.mp4" } }
+  ],
+
+  "grading": {
+    "title": "Color grading",
+    "caption": "Arraste para comparar o material bruto com a correção final.",
+    "before": "media/grade-before.jpg",
+    "after": "media/grade-after.jpg",
+    "beforeLabel": "Log / Bruto",
+    "afterLabel": "Grade final"
+  },
+
+  "about": {
+    "statement": "Acredito que edição é ritmo antes de ser técnica. Cada corte é uma decisão sobre o que o público sente — e o meu trabalho é fazer essas decisões parecerem invisíveis.",
+    "photo": "media/p06.jpg",
+    "stats": [
+      { "value": 8, "suffix": "+", "label": "anos editando" },
+      { "value": 240, "suffix": "+", "label": "projetos entregues" },
+      { "value": 60, "suffix": "", "label": "marcas atendidas" }
+    ]
+  },
+
+  "clients": ["Aurora", "Kinetik", "Maré", "Solaris", "Nórdica", "Pulso", "Vértice", "Lumen", "Okra", "Ondas"],
+
+  "services": [
+    { "title": "Edição & Montagem", "text": "Publicidade, documentário, videoclipe e branded content — da decupagem ao corte final." },
+    { "title": "Motion Design", "text": "Tipografia animada, vinhetas, lower thirds e identidades em movimento." },
+    { "title": "Color Grading", "text": "Correção e look para manter consistência e reforçar a narrativa." },
+    { "title": "Cortes para Social", "text": "Versões verticais e curtas otimizadas para Reels, TikTok e Shorts." }
+  ],
+
+  "contact": {
+    "kicker": "Próximo projeto",
+    "headline": ["Vamos", "criar algo?"],
+    "cta": "Mandar um oi"
+  }
+}

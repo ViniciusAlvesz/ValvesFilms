@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vitutai — Editor de vídeo & Motion Designer</title>
+  <meta name="description" content="Portfólio de edição de vídeo, motion design e color grading." />
+  <meta name="theme-color" content="#0b0b0c" />
+  <link rel="preload" href="./content/site.json" as="fetch" crossorigin />
+</head>
+<body class="is-loading">
+  <!-- Loader: timecode contando até o "primeiro frame" -->
+  <div class="loader" aria-hidden="true">
+    <div class="loader__tc mono"><span data-loader-tc>00:00:00:00</span></div>
+    <div class="loader__bar"><span></span></div>
+    <div class="loader__meta mono"><span class="rec"></span>REC</div>
+  </div>
+
+  <div class="cursor" aria-hidden="true"><span class="cursor__label">Play</span></div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="header">
+    <a href="#top" class="header__logo" data-name>Vitutai</a>
+    <nav class="header__nav" aria-label="Principal">
+      <a href="#trabalhos">Trabalhos</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <div class="header__tc mono" aria-hidden="true"><span class="rec"></span><span data-scroll-tc>00:00:00:00</span></div>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero" data-section="hero">
+      <div class="hero__media">
+        <video class="hero__video" muted loop playsinline autoplay preload="auto" data-hero-video></video>
+        <div class="hero__shade"></div>
+      </div>
+      <div class="hero__inner">
+        <p class="hero__kicker mono" data-hero-kicker></p>
+        <h1 class="hero__title display" data-hero-title></h1>
+        <div class="hero__bottom">
+          <ul class="hero__lines" data-hero-lines></ul>
+          <p class="hero__subtitle" data-hero-subtitle></p>
+          <button class="btn btn--play" data-play-reel data-cursor="Play">
+            <span class="btn__icon">▶</span><span>Assistir reel</span>
+          </button>
+        </div>
+      </div>
+      <div class="hero__scroll mono">Role para explorar <span>↓</span></div>
+    </section>
+
+    <!-- MARQUEE -->
+    <section class="marquee" aria-label="Especialidades"><div class="marquee__track" data-marquee="services"></div></section>
+
+    <!-- DESTAQUES (carrossel horizontal fixado) -->
+    <section class="featured" id="trabalhos" data-section="featured">
+      <div class="featured__pin">
+        <header class="section-head">
+          <span class="section-head__index mono">01</span>
+          <h2 class="section-head__title display" data-featured-title></h2>
+          <span class="featured__counter mono"><span data-featured-current>01</span> / <span data-featured-total>04</span></span>
+        </header>
+        <div class="featured__track" data-featured-track></div>
+        <div class="featured__progress"><span data-featured-progress></span></div>
+      </div>
+    </section>
+
+    <!-- ÍNDICE -->
+    <section class="index" data-section="index">
+      <header class="section-head">
+        <span class="section-head__index mono">02</span>
+        <h2 class="section-head__title display">Todos os projetos</h2>
+      </header>
+      <div class="filters" role="tablist" data-filters></div>
+      <ul class="index__list" data-index-list></ul>
+      <div class="index__preview" aria-hidden="true"><video muted loop playsinline data-index-preview></video></div>
+    </section>
+
+    <!-- COLOR -->
+    <section class="grading" data-section="grading">
+      <header class="section-head">
+        <span class="section-head__index mono">03</span>
+        <h2 class="section-head__title display" data-grading-title></h2>
+      </header>
+      <div class="compare" data-compare>
+        <img class="compare__img" data-compare-after alt="" />
+        <div class="compare__before"><img class="compare__img" data-compare-before alt="" /></div>
+        <span class="compare__label compare__label--l mono" data-compare-before-label></span>
+        <span class="compare__label compare__label--r mono" data-compare-after-label></span>
+        <div class="compare__handle"><span>↔</span></div>
+        <input class="compare__range" type="range" min="0" max="100" value="50" aria-label="Comparar antes e depois" />
+      </div>
+      <p class="grading__caption" data-grading-caption></p>
+    </section>
+
+    <!-- SOBRE -->
+    <section class="about" id="sobre" data-section="about">
+      <header class="section-head">
+        <span class="section-head__index mono">04</span>
+        <h2 class="section-head__title display">Sobre</h2>
+      </header>
+      <p class="about__statement" data-about-statement></p>
+      <ul class="about__stats" data-about-stats></ul>
+    </section>
+
+    <!-- CLIENTES -->
+    <section class="clients" aria-label="Clientes">
+      <p class="clients__label mono">Marcas com quem já trabalhei</p>
+      <div class="marquee marquee--clients"><div class="marquee__track" data-marquee="clients"></div></div>
+    </section>
+
+    <!-- SERVIÇOS -->
+    <section class="services" id="servicos" data-section="services">
+      <header class="section-head">
+        <span class="section-head__index mono">05</span>
+        <h2 class="section-head__title display">Serviços</h2>
+      </header>
+      <ol class="services__list" data-services></ol>
+    </section>
+
+    <!-- CONTATO -->
+    <section class="contact" id="contato" data-section="contact">
+      <p class="contact__kicker mono" data-contact-kicker></p>
+      <h2 class="contact__headline display" data-contact-headline></h2>
+      <div class="contact__actions">
+        <a class="btn btn--big" data-contact-cta data-magnetic></a>
+        <a class="contact__email" data-contact-email></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <ul class="footer__socials" data-socials></ul>
+    <p class="footer__meta mono"><span data-location></span> · <span data-clock>--:--</span></p>
+    <p class="footer__meta mono">© <span data-year></span> <span data-name></span></p>
+  </footer>
+
+  <!-- Player -->
+  <div class="modal" role="dialog" aria-modal="true" aria-label="Player de vídeo" hidden>
+    <button class="modal__close mono" data-modal-close>Fechar ✕</button>
+    <div class="modal__frame" data-modal-frame></div>
+    <p class="modal__info mono" data-modal-info></p>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
